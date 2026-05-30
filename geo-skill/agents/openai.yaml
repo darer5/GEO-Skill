@@ -1,0 +1,4 @@
+interface:
+  display_name: "GEO Skill 核心引擎"
+  short_description: "诊断并优化百度 AI 搜索、豆包、小红书点点的 GEO 文案。"
+  default_prompt: "请提供目标平台和原始文案，我会按平台分别打分、诊断，并输出 GEO 改写版本。"
